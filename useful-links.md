@@ -66,11 +66,12 @@ Alternatively, you can find the same list on this page (but it might not be in s
 - [Google Codelabs](https://codelabs.developers.google.com/)
 - [MIT OpenCourseWare - Free Online Course Materials](https://ocw.mit.edu/)
 - [Stanford Engineering Everywhere - Home](https://see.stanford.edu/)
+- [Picture of the Year - Wikimedia Commons](https://commons.wikimedia.org/wiki/Commons_talk:Picture_of_the_Year)
 
 ## 🧮 Maths
 
 - [Mathigon – The Mathematical Playground](https://mathigon.org/)
-- [3Blue1Brown](https://www.3blue1brown.com/) (e.g. [Essence of calculus](https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr))
+- [3Blue1Brown](https://www.3blue1brown.com/) (e.g. [Essence of calculus - 3Blue1Brown](https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr), [linear algebra](https://www.3blue1brown.com/?topic=linear-algebra))
 - [3Blue1Brown - SoME1 results](https://www.3blue1brown.com/blog/some1-results) (and following events)
 - [SoME](https://some.3b1b.co/)
 - [Lockdown math announcement - 3Blue1Brown](https://www.youtube.com/watch?v=ppWPuXsnf1Q&list=PLZHQObOWTQDP5CVelJJ1bNDouqrAhVPev&ab_channel=3Blue1Brown)
@@ -98,7 +99,7 @@ Alternatively, you can find the same list on this page (but it might not be in s
 - [Matrix Multiplication](http://matrixmultiplication.xyz/)
 - [The Matrix Arcade](https://yizhe-ang.github.io/matrix-explorable/)
 - [Calculus – Intellectual Mathematics](https://intellectualmathematics.com/calculus/)
-- [Calculator Suite - GeoGebra](https://www.geogebra.org/calculator)
+- [Calculator Suite - GeoGebra](https://www.geogebra.org/calculator) (my [favorites](https://www.geogebra.org/u/sam_med#favorites))
 - [Desmos - Graphing Calculator](https://www.desmos.com/calculator)
 - [Symbolab Math Calculator - Step by Step calculator](https://www.symbolab.com/)
 - [The On-Line Encyclopedia of Integer Sequences® (OEIS®)](https://oeis.org/)
@@ -106,6 +107,8 @@ Alternatively, you can find the same list on this page (but it might not be in s
 - [Interactive Linear Algebra - Dan Margalit, Joseph Rabinoff](https://textbooks.math.gatech.edu/ila/index.html)
 - [Probability Playground: Exploring Probability Distributions and their Relationships](https://www.acsu.buffalo.edu/~adamcunn/probability/probability.html)
 - [Wumbo](https://wumbo.net/)
+- [Interactive Matrix Visualization](https://shad.io/MatVis/)
+- [Step-by-step calculators - MathDF](https://mathdf.com/)
 
 ## 💻 ICT/Software
 
@@ -144,8 +147,8 @@ Alternatively, you can find the same list on this page (but it might not be in s
 - [Sorting Algorithms Animations - Toptal®](https://www.toptal.com/developers/sorting-algorithms)
 - [Programming](https://www.nayuki.io/category/programming)
 - [Collision Detection](https://www.jeffreythompson.org/collision-detection/)
-- [Qt Tutorial (playlist) - Derek Banas](https://www.youtube.com/watch?v=I96uPDifZ1w&list=PLGLfVvz_LVvQrqLpBB4Sfz7gxMN9shP6v&ab_channel=DerekBanas)
-- [Compose Camp - Android Developers](https://developer.android.com/compose-camp)
+- [Qt Tutorial : C++ Notepad App - Derek Banas](https://www.youtube.com/watch?v=I96uPDifZ1w&list=PLGLfVvz_LVvQrqLpBB4Sfz7gxMN9shP6v&ab_channel=DerekBanas)
+- [Compose Camp - Android Developers](https://developer.android.com/compose-camp)
 - [Mia Tang](https://www.mia-tang.com/blog)
 - [Welcome to Comprehensive Rust 🦀 - Comprehensive Rust 🦀](https://google.github.io/comprehensive-rust/)
 - [CodesCracker: Learn Online Coding](https://codescracker.com/)
@@ -174,6 +177,9 @@ Alternatively, you can find the same list on this page (but it might not be in s
 - [SQL Joins Visualizer](https://sammed05.github.io/sql-joins-app/)
 - [External Sorting Visualizer](https://valeriodiste.github.io/ExternalMergeSortVisualizer/External%20Merge%20Sort%20Visualizer/index.html)
 - [Exercism](https://exercism.org/tracks)
+- [Pikuma: Fundamentals of computer science and mathematics](https://pikuma.com/)
+- [Facts and myths about Python names and values - Ned Batchelder](https://nedbatchelder.com/text/names.html)
+- [Python Tutor - Python Online Compiler with Visual Debugger](https://pythontutor.com/)
 
 ##### 💼 Job Interview Preparation
 
@@ -293,7 +299,7 @@ Alternatively, you can find the same list on this page (but it might not be in s
 - [Godot Shaders - Make your games beautiful!](https://godotshaders.com/)
 - [GODOT Community Poll 2024](https://docs.google.com/forms/d/1eicOppRQG2RFZ8CjIGFf5Kha5yklO854fV8-YFtlWxk/viewanalytics)
 - [Course - CS50's Introduction to Game Development - edX](https://learning.edx.org/course/course-v1:HarvardX+CS50G+Games/home)
-- [Unreal Engine 5 Beginner Tutorial - UE5 Starter Course 2022 - Unreal Sensei](https://youtu.be/k-zMkzmduqI)
+- [Unreal Engine 5 Beginner Tutorial - UE5 Starter Course - Unreal Sensei](https://youtu.be/k-zMkzmduqI)
 - [The Unity Tutorial For Complete Beginners - Game Maker's Toolkit](https://youtu.be/XtQMytORBmM)
 - [Download the latest indie games - itch.io](https://itch.io/)
 - [Home - Dev Assets](http://devassets.com/)
@@ -304,6 +310,7 @@ Alternatively, you can find the same list on this page (but it might not be in s
 - [Talks - Andrew Willmott](http://www.andrewwillmott.com/talks)
 - [Unity - Manual: Unity User Manual](https://docs.unity3d.com/Manual/index.html)
 - [Harry Alisavakis – My journey through video game development](https://halisavakis.com/)
+- [Technically Art – Harry Alisavakis](https://halisavakis.com/category/technically-art/)
 - [https://acegikmo.com/](https://acegikmo.com/)
 - [Bitsy](https://bitsy.org/)
 - [Home - GameDev.net](https://www.gamedev.net/)
@@ -329,7 +336,14 @@ Alternatively, you can find the same list on this page (but it might not be in s
 - [Godot 4.3, a shared effort](https://godotengine.org/releases/4.3/)
 - ['GMTK Game Jam Games' a list of games by GameMakersTK - Backloggd](https://backloggd.com/u/GameMakersTK/list/gmtk-game-jam-games/)
 - [Blocky Planet — Making Minecraft Spherical](https://www.bowerbyte.com/posts/blocky-planet/)
-- [Game Math: Trigonometry Basics – Sine & Cosine - Ming-Lun "Allen" Chou - 周明倫](https://allenchou.net/2019/08/trigonometry-basics-sine-cosine/)
+- [Game Math Series - Ming-Lun "Allen" Chou - 周明倫](https://allenchou.net/game-math-series/)
+- [Game Physics Series - Ming-Lun "Allen" Chou - 周明倫](https://allenchou.net/game-physics-series/)
+- [Game Programming Series - Ming-Lun "Allen" Chou - 周明倫](https://allenchou.net/game-programming-series/)
+- [Making a Clock - Introduction to Godot Engine 4](https://catlikecoding.com/godot/introduction/1-making-a-clock/)
+- [Twine / An open-source tool for telling interactive, nonlinear stories](https://twinery.org/)
+- [The Illustrated Nature — Dragos Matkovski](https://www.matkovskidragos.com/the-illustrated-nature) & [Stylized Nature: Vegetation, Animation, Shaders](https://80.lv/articles/stylized-nature-vegetation-animation-shaders/)
+- [Game AI Pro](https://www.gameaipro.com/)
+- [Fake-screen it until you make it](https://charlesboury.fr/articles/fake-screen-it.html) (art direction for game dev)
 
 ##### 🌟 Shaders/VFX
 
@@ -345,6 +359,8 @@ Alternatively, you can find the same list on this page (but it might not be in s
 - [Ray Tracing in One Weekend Series](https://raytracing.github.io/)
 - [A Beginner's Guide to Coding Graphics Shaders](https://gamedevelopment.tutsplus.com/tutorials/a-beginners-guide-to-coding-graphics-shaders--cms-23313?_ga=2.234496670.1083075034.1533402462-179510587.1530837717)
 - [Jettelly Learn](https://learn.jettelly.com/course/unity-shader-bible/usb-chapter-1/)
+- [Technically Art – Harry Alisavakis](https://halisavakis.com/category/technically-art/)
+- [Archive – Harry Alisavakis](https://halisavakis.com/archive/)
 - [Daniel Ilett - Games - Shaders - Tutorials](https://danielilett.com/)
 - [Compute Shaders - Catlike Coding](https://catlikecoding.com/unity/tutorials/basics/compute-shaders/)
 - [My take on shaders: Compute shaders – Harry Alisavakis](https://halisavakis.com/my-take-on-shaders-compute-shaders/)
@@ -377,6 +393,11 @@ Alternatively, you can find the same list on this page (but it might not be in s
 - [MOTUS by Branta Games](https://brantagames.itch.io/motus)
 - [Making Fire](https://charlesboury.fr/articles/fire-fx-breakdown.html)
 - [shader basics](https://bobacupcake.com/shader-basics)
+- [flockaroo](https://flockaroo.at/)
+- [On Crafting Painterly Shaders - Maxime Heckel's Blog](https://blog.maximeheckel.com/posts/on-crafting-painterly-shaders/)
+- [Thomas Hooper](https://www.stainlessvision.com/) ([tdhooper - Shadertoy](https://www.shadertoy.com/user/tdhooper))
+- [nimitz - Shadertoy](https://www.shadertoy.com/user/nimitz)
+- [AAA - Analytical Anti-Aliasing](https://blog.frost.kiwi/analytical-anti-aliasing/)
 - Videos
   - [Shader Basics, Blending & Textures • Shaders for Game Devs [Part 1]](www.youtube.com/watch?v=kfM-yu0iQBk&t=4s)
   - [Shaders 101 - Intro to Shaders - Dan Game Dev](https://www.youtube.com/watch?v=T-HXmQAMhG0&t=3s)
@@ -439,8 +460,14 @@ Alternatively, you can find the same list on this page (but it might not be in s
 - [Emergent Garden](https://emergentgarden.io/)
 - [Simone Conradi – Mathematical art and physics simulations](https://profconradi.com/)
 - [TreeIt - Tree Generator](https://www.evolved-software.com/treeit/treeit)
+- [bleuje](https://bleuje.com/)
+- [Robert Hodgin – Portfolio v2](https://roberthodgin.com/)
+- [generated-space](https://generated.space/)
+- [jn3008](https://jn3008.com/) ([gallery](https://jn3008.com/gallery))
+- [Generative Artistry](https://generativeartistry.com/)
+- [A. L. Crego GIFs - Find & Share on GIPHY](https://giphy.com/alcrego)
 
-##### **🧪** Cellular automata & r**eaction-diffusion**
+##### **🧪** Cellular automata & reaction-diffusion
 
 - [Reaction-Diffusion Tutorial - KarlSims](https://www.karlsims.com/rd.html)
 - [Reaction diffusion simulation](https://pmneila.github.io/jsexp/grayscott/)
@@ -479,6 +506,8 @@ Alternatively, you can find the same list on this page (but it might not be in s
 - [9bit Science: Raymarching Distance Fields](http://9bitscience.blogspot.com/2013/07/raymarching-distance-fields_14.html)
 - [Log-spherical Mapping in SDF Raymarching](https://www.osar.fr/notes/logspherical/)
 - [Signed distance functions in 46 lines of Python](https://vgel.me/posts/donut/)
+- [Jon Baker, Graphics Programming](https://jbaker.graphics/index.html)
+- [Procedural Content Generation in Games book](https://www.pcgbook.com/)
 
 #### 🌪️ Fluid simulations
 
@@ -513,6 +542,9 @@ Alternatively, you can find the same list on this page (but it might not be in s
 - [Computer Graphics from Scratch - Gabriel Gambetta](https://www.gabrielgambetta.com/computer-graphics-from-scratch/index.html) (also [Client-Server Game Architecture](https://www.gabrielgambetta.com/client-server-game-architecture.html))
 - [Graphics Programming Weekly - Article Database](https://www.jendrikillner.com/article_database/)
 - [Chris’ Graphics Blog - This is my graphics blog where I’ll post about graphics programming](https://wallisc.github.io/)
+- [Eric Arnebäck - How to Start Learning Computer Graphics Programming](https://erkaman.github.io/posts/beginner_computer_graphics.html)
+- [3DMATH.XYZ](https://endesga.xyz/)
+- [Keenan Crane](https://www.cs.cmu.edu/~kmcrane/)
 
 #### 🎨 Design (web, app)
 
@@ -540,10 +572,6 @@ Alternatively, you can find the same list on this page (but it might not be in s
 - [CNN Explainer](https://poloclub.github.io/cnn-explainer/)
 - [3Blue1Brown - But what is a Neural Network?](https://www.3blue1brown.com/lessons/neural-networks)
 - [Neural networks and deep learning](http://neuralnetworksanddeeplearning.com/)
-- [How Does AI Detect Objects? (Technical) - by Richmond Alake - Towards Data Science](https://towardsdatascience.com/how-does-ai-detect-objects-technical-d8d63fc12881)
-- [Haar-like feature - Wikipedia](https://en.wikipedia.org/wiki/Haar-like_feature)
-- [The mostly complete chart of Neural Networks, explained - by Andrew Tch - Towards Data Science](https://towardsdatascience.com/the-mostly-complete-chart-of-neural-networks-explained-3fb6f2367464)
-- [Image Classification in 10 Minutes with MNIST Dataset - by Orhan G. Yalçın - Towards Data Science](https://towardsdatascience.com/image-classification-in-10-minutes-with-mnist-dataset-54c35b77a38d)
 - [Using neural nets to recognize handwritten digits](http://neuralnetworksanddeeplearning.com/chap1.html)
 - [A visual introduction to machine learning](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/)
 - [Teachable Machine](https://teachablemachine.withgoogle.com/)
@@ -564,7 +592,7 @@ Alternatively, you can find the same list on this page (but it might not be in s
 - [Magenta](https://magenta.tensorflow.org/)
 - [Google AI Blog](https://ai.googleblog.com/)
 - [Google's latest experiments in Labs](https://labs.google/)
-- [Machine Learning - Google for Developers](https://developers.google.com/machine-learning/)
+- [Machine Learning - Google for Developers](https://developers.google.com/machine-learning/)
 - [AI Based Solutions for Developers - Google for Developers](https://developers.google.com/focus/ai-development)
 - [AI Based Solutions for Developers - Google for Developers](https://developers.google.com/focus/ai-development)
 - [Diffusers.ipynb - Colaboratory](https://colab.research.google.com/github/huggingface/notebooks/blob/main/diffusers/diffusers_intro.ipynb)
@@ -599,6 +627,9 @@ Alternatively, you can find the same list on this page (but it might not be in s
 - [No one’s ready for this - The Verge](https://www.theverge.com/2024/8/22/24225972/ai-photo-era-what-is-reality-google-pixel-9)
 - [Is Google Training AI on YouTube Videos? - vlogbrothers](https://www.youtube.com/watch?v=JiMXb2NkAxQ)
 - [MNIST MLP – Visualisierung der Inferenz](https://nn-vis.noelith.dev/)
+- [AI or Not game. Is this image real or AI? Can you tell? Take the test](https://sightengine.com/ai-or-not)
+- [Arena Leaderboard - Compare & Benchmark the Best Frontier AI Models](https://arena.ai/leaderboard)
+- [mind](https://moebio.com/mind/)
 - Videos
   - [Neural Networks from Scratch - P.4 Batches, Layers, and Objects - sentdex](https://www.youtube.com/watch?v=TEWy9vZcxW4&list=PLQVvvaa0QuDcjD5BAw2DxE6OF2tius3V3&index=6)
   - [Introduction - CS50's Introduction to Artificial Intelligence with Python 2020 - CS50](https://youtu.be/gR8QvFmNuLE?list=PLhQjrBD2T382Nz7z1AEXmioc27axa19Kv)
@@ -648,6 +679,9 @@ Alternatively, you can find the same list on this page (but it might not be in s
   - [DeepMind x UCL RL Lecture Series - Introduction to Reinforcement Learning [1/13]](https://[DeepMind x UCL RL Lecture Series - Introduction to Reinforcement Learning [1/13] - Google DeepMind](www.youtube.com/watch?v=TCCjZe0y4Qc&list=PLqYmG7hTraZCRwoyGxvQkqVrZgDQi4m-5&ab_channel=GoogleDeepMind))
   - [What is Machine Learning? - Google Cloud Tech](https://www.youtube.com/watch?v=HcqpanDadyQ&list=PLIivdWyY5sqJxnwJhe3etaK7utrBiPBQ2&ab_channel=GoogleCloudTech)
   - [What are Transformer Models and how do they work? - Luis Serrano Academy](https://www.youtube.com/watch?v=qaWMOYf4ri8&ab_channel=Serrano.Academy)
+  - [Large Language Models explained briefly - 3Blue1Brown](https://www.youtube.com/watch?v=LPZh9BOjkQs&ab_channel=3Blue1Brown)
+  - [Transformers, the tech behind LLMs - Deep Learning Chapter 5 - 3Blue1Brown](https://www.youtube.com/watch?v=wjZofJX0v4M&ab_channel=3Blue1Brown)
+  - [Visualizing transformers and attention - Talk for TNG Big Tech Day '24 - Grant Sanderson](https://www.youtube.com/watch?v=KJtZARuO3JY&ab_channel=GrantSanderson)
 - AI platforms/models/experiments/papers
   - [ChatGPT](https://chat.openai.com/)
   - [Gemini](https://gemini.google.com/app)
@@ -737,6 +771,10 @@ Alternatively, you can find the same list on this page (but it might not be in s
 - [Sound Studio and Audio Calculations - Eberhard Sengpiel](https://sengpielaudio.com/Calculations03.htm)
 - [Converting wavetables to Ableton Operator AMS waves - Bart Wronski](https://bartwronski.com/2021/01/05/converting-wavetables-to-ableton-operator-ams-waves/)
 - [REW - Room EQ Wizard Room Acoustics Software](https://www.roomeqwizard.com/)
+- [Oscilloscope Music - Max for Live patches](https://oscilloscopemusic.com/software/maxforlive/) & [Oscilloscope Music - OsciStudio](https://oscilloscopemusic.com/software/oscistudio/) ([videos](https://www.youtube.com/c/jerobeamfenderson1))
+- [purr-data - Purr Data - Jonathan Wilkes’ cross-platform Pd-l2ork version](https://agraef.github.io/purr-data/)
+- [A visual programming environment for audio experimentation, prototyping and education ⋅ plugdata](https://plugdata.org/)
+- [Friture](https://friture.org/)
 
 #### 🖍️ Drawing/visual arts (+ textures & brushes)
 
@@ -752,6 +790,8 @@ Alternatively, you can find the same list on this page (but it might not be in s
   - [Getting started with Photoshop brushes - Adobe](https://www.adobe.com/products/photoshop/photoshop-brushes.html)
   - [Free Textures for Photoshop - PNG / JPG (2025) - Resource Boy](https://resourceboy.com/textures/)
   - [Free Stock Footage Archive — Creative Commons Stock Footage (](https://freestockfootagearchive.com/)[Glitch Archive](https://freestockfootagearchive.com/category/glitchfootage/))
+  - [Free paper textures - 16 files - incza's Ko-fi Shop](https://ko-fi.com/s/acff7a1bd2)
+  - [Devin Elle Kurtz](https://tamberella.gumroad.com/)
 
 ## 🎵 Music (+ samples & plugins)
 
@@ -855,6 +895,7 @@ Alternatively, you can find the same list on this page (but it might not be in s
   - [Freebies Vault Unlocked - Free Samples & Serum Presets](https://www.antidoteaudio.com/freebies-vault-access-thank-you)
   - [Sample Packs – Pianobook](https://www.pianobook.co.uk/packs/)
   - [Venus Theory - Home](https://venustheory.com/) (e.g. [Strands // Intimate Cinematic Cello](https://venustheory.gumroad.com/l/strands))
+  - [Venus Theory AURAS // Free Instruments For All - Gumroad](https://venustheory.gumroad.com/?section=FwIrld1naaSk6x_CkPO3Ow%3D%3D) & [FREEBIES](https://venustheory.gumroad.com/?section=RbMiGyT6FZI7oSyiFt3B2w%3D%3D)
   - [Neoluminum Vol. 3 Sample Pack [FREE DOWNLOAD] by Neoluminum](https://soundcloud.com/neoluminum/vol-3-sample-pack)
 
 ## 🔬 Science/engineering/data visualization
@@ -946,7 +987,7 @@ Alternatively, you can find the same list on this page (but it might not be in s
 - [Manifesto on the Teaching of Mathematics – Intellectual Mathematics](https://intellectualmathematics.com/manifesto/)
 - [Lea Verou](https://lea.verou.me/) ([An Introduction to Modern Web Technologies](https://projects.verou.me/talks/intro/#slide1))
 - [Matt Might's blog](https://matt.might.net/articles/) ([The illustrated guide to a Ph.D.](https://matt.might.net/articles/phd-school-in-pictures/), [What every computer science major should know](https://matt.might.net/articles/what-cs-majors-should-know/), [Hacking strength: Gaining muscle with least resistance](https://matt.might.net/articles/hacking-strength/) and [HOWTO: Change your behavior](https://matt.might.net/articles/how-to-change-your-behavior/))
-- [Naval - Archive](https://nav.al/archive) ([Happiness](https://nav.al/happiness))
+- [Naval - Archive](https://nav.al/archive) ([Happiness](https://nav.al/happiness), [How to Get Rich](https://nav.al/rich))
 - [How Google perfected the web - The Verge](https://www.theverge.com/c/23998379/google-search-seo-algorithm-webpage-optimization)
 - [Finding The Air Cannon](https://www.twobraids.com/2024/01/air-cannon.html)
 - [The Videogame Industry Does Not ExistWhy We Should Think Beyond Commercial Game Production - Books Gateway - MIT Press](https://direct.mit.edu/books/oa-monograph/5572/The-Videogame-Industry-Does-Not-ExistWhy-We-Should)
@@ -1176,6 +1217,12 @@ Alternatively, you can find the same list on this page (but it might not be in s
 - [Snake in a QR code](https://mattkc.com/etc/snakeqr/)
 - [Augmented Physics: Creating Interactive and Embedded Physics Simulations from Static Textbook Diagrams](https://ryosuzuki.org/augmented-physics/)
 - [Expo](https://expo.dev/)
+- [Mathgen: Randomly generated math papers](https://thatsmathematics.com/mathgen/)
+- [STEREOGRAM by Daniel Linssen](https://managore.itch.io/stereogram)
+- [Explore the Thinky Games database](https://thinkygames.com/games/)
+- [Simone's Computer](https://simone.computer/#/)
+- [Quaternius • Tutorials](https://quaternius.com/tutorials.html)
+- [macOS Cursor - pling.com](https://www.pling.com/p/1408466)
 
 ## 🛠 Tools
 
@@ -1294,7 +1341,6 @@ Alternatively, you can find the same list on this page (but it might not be in s
 - [Tap BPM - Online Beats Per Minute Calculator And Counter](https://www.beatsperminuteonline.com/)
 - [HTML to JSX](https://transform.tools/html-to-jsx)
 - [Domain Price Checker](https://pc.domains/)
-- [Twine / An open-source tool for telling interactive, nonlinear stories](https://twinery.org/)
 - [tldraw](https://www.tldraw.com/)
 - [AdBlock Tester: test your AdBlock extensions](https://adblock-tester.com/)
 - [Rebelle - real media paint software](https://www.escapemotions.com/products/rebelle/about)
@@ -1393,7 +1439,7 @@ Alternatively, you can find the same list on this page (but it might not be in s
 - [Cloock](https://cloock.co/) ([app](https://cloock.co/oapp))
 - [CPU Scheduling Algorithm Simulator](https://scheduling-algorithm-simulator.vercel.app/)
 - [Copyscape Plagiarism Checker - Duplicate Content Detection Software](https://www.copyscape.com/)
-- [WinDirStat - Windows Directory Statistics](https://windirstat.net/)
+- [WinDirStat - Windows Directory Statistics](https://windirstat.net/) & [QDirStat](https://github.com/shundhammer/qdirstat)
 - [Free cronjobs - from minutely to once a year. - cron-job.org](https://cron-job.org/en/)
 - [Cron expression generator by Cronhub](https://crontab.cronhub.io/)
 - [scritch editor by torcado](https://torcado.itch.io/scritch-editor)
@@ -1434,6 +1480,10 @@ Alternatively, you can find the same list on this page (but it might not be in s
 - [The Bézier Game](https://bezier.method.ac/) & [Shape Type](https://shape.method.ac/)
 - [Home - εxodus](https://reports.exodus-privacy.eu.org/en/)
 - [Plasticity - CAD for artists.](https://www.plasticity.xyz/)
+- [Tier List Maker for Everything - TierMaker](https://tiermaker.com/) & [Tier Lists with Live Voting - TierMaker Live 🔴](https://live.tiermaker.com/)
+- [Android Find Hub](https://www.google.com/android/find/)
+- [AudioMass - Audio Editor](https://audiomass.co/)
+- [WebAIM: Contrast Checker](https://webaim.org/resources/contrastchecker/)
 - AI/AI-assisted tools
   - [Futurepedia - The Largest AI Tools Directory - Home](https://www.futurepedia.io/)
   - [There's An AI For That - The Biggest AI Aggregator](https://theresanaiforthat.com/)
@@ -1499,6 +1549,7 @@ Alternatively, you can find the same list on this page (but it might not be in s
   - [Immich - Self-hosted photo and video management solution](https://immich.app/)
   - [Vibe. - Transcribe. on Your Own.](https://thewh1teagle.github.io/vibe/)
   - [Quick QR Art - QR Code AI Art Generator](https://quickqr.art/)
+  - [The Ultimate Vocal Remover Application](https://ultimatevocalremover.com/)
 
 ## 📽️ Useful YouTube playlists/courses (everything)
 
@@ -1657,8 +1708,10 @@ Alternatively, you can find the same list on this page (but it might not be in s
 - My things:
   - [Samuel's blog](https://sammed05.github.io/sm_blog/)
   - [Your Stars - GitHub](https://github.com/SamMed05?tab=stars)
+  - [Favourite YouTube channels / Featured channels](https://www.youtube.com/@samuelmediani/featured)
   - [Life & Motivation - Samuel](https://www.youtube.com/playlist?list=PLF318s8J0we4LFHYMx4tABhKN7QDa8RCP)
   - [Saved items - Collection by SamMed - itch.io](https://itch.io/c/996779/saved-items)
+  - [Sam (samumedio) - Profile - Pinterest](https://www.pinterest.com/samumedio/)
   - [AnkiWeb](https://ankiweb.net/shared/by-author/1919998254)
   - [Sam (samumedio) - Profile - Pinterest](https://www.pinterest.com/samumedio/)
   - [Spotify – Samuel](https://open.spotify.com/user/tufc032h2onz3ugn7ejc1u6db/playlists)
