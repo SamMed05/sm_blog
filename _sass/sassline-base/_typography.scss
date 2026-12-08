@@ -75,7 +75,7 @@ a {
     background-position: 0 111%;
     -webkit-transition: background-size .25s ease;
     transition: background-size .25s ease;
-    padding: 2px 2px 0 0;
+    // padding: 2px 2px 0 0;
     border-bottom: 2px solid variables.$linkColour;
     &:hover {
       background-size: 100% 92%;
