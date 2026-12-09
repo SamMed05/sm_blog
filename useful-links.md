@@ -50,6 +50,21 @@ Alternatively, you can find the same list on this page (but it might not be in s
 </div>
 {% endunless %}
 
+First of all, my things:
+
+- [Samuel's blog](https://sammed05.github.io/sm_blog/)
+- [Your Stars - GitHub](https://github.com/SamMed05?tab=stars)
+- [Favourite YouTube channels / Featured channels](https://www.youtube.com/@samuelmediani/featured)
+- [Life & Motivation - Samuel](https://www.youtube.com/playlist?list=PLF318s8J0we4LFHYMx4tABhKN7QDa8RCP)
+- [My IG collection of posts on Life & Meaning (last update: dec 2026)](https://sammed05.github.io/sm_blog/life-and-meaning/)
+- [Saved items - Collection by SamMed - itch.io](https://itch.io/c/996779/saved-items)
+- [Sam (samumedio) - Profile - Pinterest](https://www.pinterest.com/samumedio/)
+- [AnkiWeb author page (decks and add-ons)](https://ankiweb.net/shared/by-author/1919998254)
+- [Sam (samumedio) - Profile - Pinterest](https://www.pinterest.com/samumedio/)
+- [Spotify – Samuel](https://open.spotify.com/user/tufc032h2onz3ugn7ejc1u6db/playlists)
+- [Certified Absolute Ultimate All-Time Greatest Songs Ever (no skips, period.) - playlist by Samuel - Spotify](https://open.spotify.com/playlist/75SIxB7G3isc6jnE5WYVsN)
+
+
 ## 🧠 General
 
 [Wikipedia](https://www.wikipedia.org/)
@@ -1705,17 +1720,3 @@ Alternatively, you can find the same list on this page (but it might not be in s
 - [Pinboard: public bookmarks for amitp](https://pinboard.in/u:amitp)
 - [Favorite Wikipedia pages about science - Austin Z. Henley](https://austinhenley.com/blog/favwikiarticles.html)
 - [Famous Speeches: A List of the Greatest Speeches of All-Time](https://jamesclear.com/great-speeches)
-- My things:
-  - [Samuel's blog](https://sammed05.github.io/sm_blog/)
-  - [Your Stars - GitHub](https://github.com/SamMed05?tab=stars)
-  - [Favourite YouTube channels / Featured channels](https://www.youtube.com/@samuelmediani/featured)
-  - [Life & Motivation - Samuel](https://www.youtube.com/playlist?list=PLF318s8J0we4LFHYMx4tABhKN7QDa8RCP)
-  - [Saved items - Collection by SamMed - itch.io](https://itch.io/c/996779/saved-items)
-  - [Sam (samumedio) - Profile - Pinterest](https://www.pinterest.com/samumedio/)
-  - [AnkiWeb](https://ankiweb.net/shared/by-author/1919998254)
-  - [Sam (samumedio) - Profile - Pinterest](https://www.pinterest.com/samumedio/)
-  - [Spotify – Samuel](https://open.spotify.com/user/tufc032h2onz3ugn7ejc1u6db/playlists)
-  - [Certified Absolute Ultimate All-Time Greatest Songs Ever (no skips, period.) - playlist by Samuel - Spotify](https://open.spotify.com/playlist/75SIxB7G3isc6jnE5WYVsN)
-  - [Best Songs - playlist by Samuel - Spotify](https://open.spotify.com/playlist/4iriTYwxqDJ5ncNNBNTZCZ)
-  - [Hi-Fi - playlist by Samuel - Spotify](https://open.spotify.com/playlist/6daD0ILJyd1gWpCWZc2YeH)
-  - [samumedio’s Music Profile - Last.fm](https://www.last.fm/user/samumedio)
