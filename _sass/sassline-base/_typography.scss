@@ -61,6 +61,7 @@ a {
   a {
     color: variables.$linkColour;
     transition: color .1s, background-color .1s;
+    overflow-wrap: anywhere;
 
     &:hover, &:active, &:focus {
       color: variables.$hoverColour;

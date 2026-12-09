@@ -20,9 +20,9 @@ body {
   //filter: grayscale(100%);
 }
 
-// disable horizontal scroll on mobile
+// Clip horizontal overflow without creating another scroll container.
 html, body {
-  overflow-x: hidden;
+  overflow-x: clip;
   // scroll-behavior: smooth;
 }
 body {
