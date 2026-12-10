@@ -182,6 +182,26 @@ There's always more reflections I want to say on this topic but I'm going to sto
 - Switching topic, the interesting take from Grant Sanderson on what AI means for math graduates: [There's never been a better time to go into math](https://youtu.be/LKrwhjOI8Nc?list=PLF318s8J0we4LFHYMx4tABhKN7QDa8RCP), and [mathematicians reactions](https://www.youtube.com/watch?v=zqzk43bSdDI) to AI (possibly) solving Riemann Hypothesis. Another interesting [opinion on this Numberphile video](https://youtu.be/FMJrEzK1wz4?t=733) on the future of mathematics after AI
 - The joy of the pain of creation, explained in this [short video by Kurzgesagt](https://youtu.be/_Jm620Z6wyo)
 - [Reasons I am Holding the Line on AI Programming](https://www.boringcactus.com/2026/11/30/not-ai-programming.html) (blog post)
+- Inigo Quilez response on what to tell 20-year-olds today:
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">Definitely learn to code, and probably get a degree too!
+
+A degree was never about getting a job, it was about learning to learn. Coding was never a bout a job, it was about learning to think in systems.
+
+Remember we too didn't know what &quot;jobs&quot; would exist when we were 20 too. Cloud Architect? UX Designer? AI engineer? Podcast Producer? Product Influence? Sleep Consultant? Personal Trainer? Wind Turbine Technician? Solar panel Installer? Esports event manager?
+
+We made those up as we went along.
+
+Kids will make new ones again. Just make sure they do learn to code (systems thinking) and get a degree (learning to learn) so they are equiped to do it on their own.</p>&mdash; inigo quilez (@iquilezles) <a href="https://x.com/iquilezles/status/2130807106131685821?ref_src=twsrc%5Etfw">December 9, 2026</a></blockquote>
+<script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+<blockquote><small><p lang="en" dir="ltr">Definitely learn to code, and probably get a degree too!
+<br>
+A degree was never about getting a job, it was about learning to learn. Coding was never a bout a job, it was about learning to think in systems.
+<br>
+Remember we too didn't know what &quot;jobs&quot; would exist when we were 20 too. Cloud Architect? UX Designer? AI engineer? Podcast Producer? Product Influence? Sleep Consultant? Personal Trainer? Wind Turbine Technician? Solar panel Installer? Esports event manager?
+<br>
+We made those up as we went along.
+<br>
+Kids will make new ones again. Just make sure they do learn to code (systems thinking) and get a degree (learning to learn) so they are equiped to do it on their own. — inigo quilez (@iquilezles) <a href="https://x.com/iquilezles/status/2130807106131685821">December 9, 2026</a></p></small></blockquote>
 - [Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973) HackerNews post with great advices on the value of learning. It's a pretty long read, if you prefer listening I'd suggest converting the full thread to plain-text with this [tool](https://tools.simonwillison.net/hacker-news-thread-export) and then read aloud with ElevenReader or similar. Here's a compilation of the best quotes/takeways for archival purposes:<br><br>
   <details>
     <summary>Reveal</summary>
@@ -209,7 +229,6 @@ There's always more reflections I want to say on this topic but I'm going to sto
           <li><i>"Without domain knowledge in zoology, you will not be able to do much else than the AI itself is capable of."</i></li>
           <li><i>"The principal sets the goals and takes on the responsibilities because they're the one who lives with the consequences of those choices... Invest in what you can be responsible for."</i></li>
       </ul>
-      <h4>The Economic Reality: Shifting Roles and Marketable Skills</h4>
       <p>On the question of how to earn a living, perspectives split sharply between adapting to higher-level roles and fearing widespread displacement.</p>
       <ul>
           <li><i>"'Writing software' is now a skill with zero economic value. Currently some skills surrounding software development are still very much economically valuable."</i></li>
@@ -222,7 +241,7 @@ There's always more reflections I want to say on this topic but I'm going to sto
           <li><i>"the vast majority of users are happy with 'good enough.'"</i> <i>"the craft of coding is dead as a profession."</i></li>
           <li><i>"Embrace being a nimble generalist who is so AI-pilled that they can literally do anything, across any domain."</i></li>
           <li><i>"There is no great generalist that is not a great expert in at least one area. You must have learned and experienced going deep first."</i></li>
-          <li>Others pointed toward physical or regulated work—<i>"hardware-related jobs,"</i> <i>"Health care, government and defense,"</i> <i>"jobs that are inherently local,"</i> or roles that <i>"involve creating an experience for others."</i></li>
+          <li>Others pointed toward physical or regulated work: <i>"hardware-related jobs,"</i> <i>"Health care, government and defense,"</i> <i>"jobs that are inherently local,"</i> or roles that <i>"involve creating an experience for others."</i></li>
           <li>Some offered a much bleaker view: <i>"Learning is indeed likely a waste of time if you are trying to use that learning to do stuff better/be useful to society and derive value from society in return for that work."</i> As another noted, <i>"hobbies are a luxury,"</i> and <i>"You need to make money by selling your hours, or you're considered a worthless leecher who deserves to die cold and hungry on the street."</i></li>
       </ul>
       <p>Several commenters warned that offloading the friction of building to AI carries hidden mental and structural costs.</p>
