@@ -176,6 +176,34 @@ And if we were to reject every software that contains AI written code, by now we
 There's always more reflections I want to say on this topic but I'm going to stop here. I finally want to link to a series of new resources and food for thought on this topic that I encountered since the last update of this post, or at least the ones I can remember now and that are the most relevant to me:
 
 - [Other](https://www.youtube.com/watch?v=h7PMmsUb5w0&pp=0gcJCbIIAYcqIYzv) [debates](https://www.youtube.com/watch?v=GDN3mPqJdvo) [by](https://www.youtube.com/watch?v=8Io7MY4SyT4) [Freya](https://www.youtube.com/watch?v=yqU_f7deBwc) [Holmer](https://www.youtube.com/watch?v=ZMfy1LUNCc0) [on](https://www.youtube.com/watch?v=7Apokm_173k) [GenAI](https://www.youtube.com/watch?v=fgGo9YG2Gmg) (very long)
+- Her recent tweet on this:
+<blockquote class="twitter-tweet"><p lang="en" dir="ltr">a peer being inspired by your work is flattering, because it means you helped someone grow in the same craft you're both passionate about
+
+someone copying your work with AI is insulting, because they treat your craft as nothing but a means to an end
+
+the problem with AI is that we are polluting the commons with things humans did not care about, treating so many crafts and the entire concept of understanding and expertise, as a means to an end, while filling public avenues for art with what is effectively creative and epistemological junk food, in favor of some imagined future of &quot;good ideas&quot; and productivity at all cost
+
+to put it more bluntly - the goal of giving every human a big red button that realizes their vision immediately, is bad
+
+if everyone could make a GTA 6 quality game in 5 minutes on a home computer based on a few sentences, it would kill the entire games industry, and it would remove almost all avenues for taking part in culture together, because now everyone has their personal infinite entertainment machine
+
+all the different sub-fields in game dev would stop growing, programming, graphics engineering, 3D modeling, writing, acting, animating, all of this is thrown out in favor of being able to make more entertainment products faster, with less humanity and care, and the only remaining craft we imagine will be left is the high level ideas, at the cost of killing everything else, and then praying that AI won't be doing those higher level ideas either at some point
+
+this is humanity giving up control of our own society and culture. I think that's bad. the end goal is bad</p>&mdash; Freya Holmér (@FreyaHolmer) <a href="https://x.com/FreyaHolmer/status/2131732083865161870">December 12, 2026</a></blockquote>
+<script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
+<blockquote><small><p>a peer being inspired by your work is flattering, because it means you helped someone grow in the same craft you're both passionate about
+<br>
+someone copying your work with AI is insulting, because they treat your craft as nothing but a means to an end
+<br>
+the problem with AI is that we are polluting the commons with things humans did not care about, treating so many crafts and the entire concept of understanding and expertise, as a means to an end, while filling public avenues for art with what is effectively creative and epistemological junk food, in favor of some imagined future of &quot;good ideas&quot; and productivity at all cost
+<br>
+to put it more bluntly - the goal of giving every human a big red button that realizes their vision immediately, is bad
+<br>
+if everyone could make a GTA 6 quality game in 5 minutes on a home computer based on a few sentences, it would kill the entire games industry, and it would remove almost all avenues for taking part in culture together, because now everyone has their personal infinite entertainment machine
+<br>
+all the different sub-fields in game dev would stop growing, programming, graphics engineering, 3D modeling, writing, acting, animating, all of this is thrown out in favor of being able to make more entertainment products faster, with less humanity and care, and the only remaining craft we imagine will be left is the high level ideas, at the cost of killing everything else, and then praying that AI won't be doing those higher level ideas either at some point
+<br>
+this is humanity giving up control of our own society and culture. I think that's bad. the end goal is bad — Freya Holmér (@FreyaHolmer) <a href="https://x.com/FreyaHolmer/status/2131732083865161870">December 12, 2026</a></p></small></blockquote>
 - A [hopeful advice from The PrimeTime](https://youtu.be/0F5zG1RQ4Ig?list=PLF318s8J0we4LFHYMx4tABhKN7QDa8RCP&t=671) to devs who feel like they are falling behind (and how what you learn is always valuable)
 - A [software engineering in 2026](https://youtu.be/-AUgb2HLYcU) analysis by NeetCode. By comparison here's his [2024 opinion/commentary](https://www.youtube.com/watch?v=TNq5pf5dLzQ&list=PLF318s8J0we50qBeBnOrDoNK-QnSRfSUe&index=196) on the CS career
 - A crude but real example (and reality check) of what happens when using ChatGPT to replace learning: [ChatGPT ruined a generation of programmers](https://youtu.be/G6GjnVM_3yM?list=PLF318s8J0we4EI2BW8hEzrTgPqoxSL14h) (some comments argue on whose fault is this. I'd say the fault is both from schools if they don't evaluate problem solving correctly and from students if they don't put the effort to actually learn. A system where the latter isn't rewarded and you pass without having to think crititically unfortunately leads to least-effort behavior which in this case is not learning anything)
@@ -192,8 +220,7 @@ Remember we too didn't know what &quot;jobs&quot; would exist when we were 20 to
 We made those up as we went along.
 
 Kids will make new ones again. Just make sure they do learn to code (systems thinking) and get a degree (learning to learn) so they are equiped to do it on their own.</p>&mdash; inigo quilez (@iquilezles) <a href="https://x.com/iquilezles/status/2130807106131685821?ref_src=twsrc%5Etfw">December 9, 2026</a></blockquote>
-<script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
-<blockquote><small><p lang="en" dir="ltr">Definitely learn to code, and probably get a degree too!
+<blockquote><small><p>Definitely learn to code, and probably get a degree too!
 <br>
 A degree was never about getting a job, it was about learning to learn. Coding was never a bout a job, it was about learning to think in systems.
 <br>
