@@ -4,9 +4,9 @@ This deck is designed both for those who want to learn the fundamentals of infor
 
 I have structured each flashcard clearly and formatted it well, including all essential information and various illustrations for visual understanding. Separate subdecks also include solved exercises, reference tables, CPU simulators (and other embeds of small interactive circuits), and much more (not meant to be memorized, but very useful to truly understand the theory).
 
-### Deck structure:
+### Deck structure
 
-```
+```text
 Computer Architecture
 ├── 01 Computer, Performance, and Logic Circuits
 │   ├── 01 Computer and Performance

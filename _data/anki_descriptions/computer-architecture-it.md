@@ -4,9 +4,9 @@ Questo deck è pensato sia per chi vuole apprendere i fondamenti dell'informazio
 
 Ho cercato di strutturare ogni flashcard in modo chiaro e ben formattato, con tutte le informazioni essenziali e diverse figure per la comprensione visiva, e sono inclusi in subdeck separati anche diversi esercizi svolti, tabelle di riferimento, simulatori di CPU (e altri embed di piccoli circuiti interattivi) e molto altro (da non imparare a memoria ma molto utili per comprendere a fondo la teoria).
 
-### Struttura mazzo:
+### Struttura mazzo
 
-```
+```text
 Architettura calcolatori 1
 ├── 01 Computer, Performance e Reti logiche
 │   ├── 01 Computer e prestazioni

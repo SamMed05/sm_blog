@@ -12,9 +12,9 @@ Le carte coprono sia i fondamenti teorici che i concetti pratici (con relativi e
 
 Molte carte includono anche diagrammi e/o video per facilitare la comprensione (oltre ad alcune simulazioni interattive!).
 
-### Struttura mazzo:
+### Struttura mazzo
 
-```
+```text
 Sistemi Operativi
 ├── 01 Intro, System Call e Struttura del SO
 ├── 02 Comandi Base del Terminale Linux

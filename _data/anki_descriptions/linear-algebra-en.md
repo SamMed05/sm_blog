@@ -4,9 +4,9 @@ It is not just a list of definitions: my goal was to build a set of flashcards t
 
 The deck includes both theory and practice, progressively covering all the fundamental topics: from logic and combinatorics to matrices, vector spaces, eigenvalues/eigenvectors, and diagonalization.
 
-### Deck structure:
+### Deck structure
 
-```
+```text
 Logic and sets
 Relations and functions
 Elements of Combinatorics

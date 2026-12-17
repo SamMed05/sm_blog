@@ -2,9 +2,9 @@ Questo deck è basato su un corso universitario italiano di Basi di Dati, seguen
 
 Le flashcard includono frequentemente figure e contenuti incorporati per facilitare e migliorare l'apprendimento. Sono inoltre presenti diversi esercizi (non pensati per essere memorizzati), con le soluzioni sul retro per verificare quanto appreso.
 
-### Struttura mazzo:
+### Struttura mazzo
 
-```
+```text
 Basi di Dati
 ├── 00 Introduzione a Database e DBMS
 ├── 01 Modello ER e Progettazione concettuale

@@ -2,9 +2,9 @@ This deck is based on an Italian Database Systems university course, largely fol
 
 ⚠ **Note:** some figures and visual materials have not been translated from Italian to English and therefore may still contain Italian text.
 
-### Deck structure:
+### Deck structure
 
-```
+```text
 Database Systems
 ├── 00 Introduction to Databases and DBMS
 ├── 01 ER Model and Conceptual Design

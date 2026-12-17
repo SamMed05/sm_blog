@@ -6,9 +6,9 @@ Some flashcards might be quite long, but this was a necessary compromise between
 
 ⚠ **Note:** Sample cards might not display correctly on the Anki website, so I recommend downloading the deck and testing it directly in the Anki application.
 
-### Deck structure:
+### Deck structure
 
-```
+```text
 Natural Numbers and the Principle of Induction
 Ordered Fields
 Complex Numbers

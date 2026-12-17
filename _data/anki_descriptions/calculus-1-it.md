@@ -6,9 +6,9 @@ Alcune flashcard potrebbero risultare particolarmente lunghe, ma questo è stato
 
 ⚠ **Nota:** Le sample card potrebbero non essere visualizzate correttamente sul sito di Anki, quindi consiglio di scaricare il mazzo e testarlo direttamente nell'applicazione Anki.
 
-### Struttura mazzo:
+### Struttura mazzo
 
-```
+```text
 Numeri naturali e Principio di induzione
 Campi ordinati
 Numeri complessi

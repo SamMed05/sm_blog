@@ -4,9 +4,9 @@ Non è solo un elenco di definizioni: ho cercato di creare un insieme di flashca
 
 Il mazzo include sia teoria che pratica, in modo da coprire progressivamente tutti gli argomenti fondamentali: dalla logica e la combinatoria, fino a matrici, spazi vettoriali, autovalori/autovettori e diagonalizzazione.
 
-### Struttura mazzo:
+### Struttura mazzo
 
-```
+```text
 Logica e insiemi
 Relazioni e funzioni
 Elementi di Calcolo Combinatorio

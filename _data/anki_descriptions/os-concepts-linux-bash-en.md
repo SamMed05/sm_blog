@@ -12,9 +12,9 @@ The cards cover both theoretical foundations and practical concepts (with exerci
 
 Many cards also have diagrams and/or videos for better understanding (plus some interactive simulations!)
 
-### Deck structure:
+### Deck structure
 
-```
+```text
 Operating Systems
 ├── 01 Intro and System Calls and OS Structure
 ├── 02 Basic Linux Terminal Commands
