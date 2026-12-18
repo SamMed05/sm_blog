@@ -56,14 +56,11 @@ First of all, my things:
 - [Your Stars - GitHub](https://github.com/SamMed05?tab=stars)
 - [Favourite YouTube channels / Featured channels](https://www.youtube.com/@samuelmediani/featured)
 - [Life & Motivation - Samuel](https://www.youtube.com/playlist?list=PLF318s8J0we4LFHYMx4tABhKN7QDa8RCP)
-- [My IG collection of posts on Life & Meaning (last update: dec 2026)](https://sammed05.github.io/sm_blog/life-and-meaning/)
+- [My Instagram collection of posts on Life & Meaning (upd. Dec 2026)](https://sammed05.github.io/sm_blog/life-and-meaning/)
 - [Saved items - Collection by SamMed - itch.io](https://itch.io/c/996779/saved-items)
-- [Sam (samumedio) - Profile - Pinterest](https://www.pinterest.com/samumedio/)
 - [AnkiWeb author page (decks and add-ons)](https://ankiweb.net/shared/by-author/1919998254)
 - [Sam (samumedio) - Profile - Pinterest](https://www.pinterest.com/samumedio/)
-- [Spotify – Samuel](https://open.spotify.com/user/tufc032h2onz3ugn7ejc1u6db/playlists)
-- [Certified Absolute Ultimate All-Time Greatest Songs Ever (no skips, period.) - playlist by Samuel - Spotify](https://open.spotify.com/playlist/75SIxB7G3isc6jnE5WYVsN)
-
+- [My Spotify Account & Playlists](https://open.spotify.com/user/tufc032h2onz3ugn7ejc1u6db/playlists) ([The best playlist.](https://open.spotify.com/playlist/75SIxB7G3isc6jnE5WYVsN))
 
 ## 🧠 General
 
