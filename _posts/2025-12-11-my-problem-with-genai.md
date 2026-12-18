@@ -162,7 +162,8 @@ On the user/client side, it's absolutely true that AI has made software more rid
 Just looking at some recent ones I personally encountered:
 
 - [Photocraft (& the rest)](https://github.com/storytold/photocraft): a community effort, currently in early alpha, to build a free Photoshop alternative and escape Adobe's expensive, predatory subscriptions (even though that's rough on Adobe's devs, and there's still a long road ahead on quality and feature parity), since existing open-source tools like GIMP or Krita aren't enough yet and differ too much to serve as a drop-in replacement for artists.
-- [LibreWrist](https://github.com/LibreStatic/LibreWrist): unlocks restricted Galaxy Watch health features like ECG on non-Samsung phones, breaking free from Samsung's ecosystem lock-in.
+- [ProCraft](https://github.com/bearcraft-studios/procraft): a cross-platform open-source painting app reimplementing Procreate (though there's still has a lot of work to do to match the brushes behavior & rendering & layer handling).
+- [LibreWrist](https://github.com/LibreStatic/LibreWrist): an Android app/patcher that unlocks restricted Galaxy Watch health features like ECG on non-Samsung phones, breaking free from Samsung's ecosystem lock-in so you get full value from the hardware you bought.
 - [CraftSpan](https://venkaris.com/craftspan/): a work tracker by Venkaris offering a cleaner, simpler alternative to ActivityWatch (though I still prefer ActivityWatch).
 - [CompressO](https://github.com/codeforreal1/compressO): a clean FFmpeg GUI for quickly compressing videos without looking up or memorizing CLI flags. There's no AI disclosure, though 600+ commits by the main dev in under 10 months, along with agent-related files and folders in the repo, point to an AI-assisted workflow.
 - [Notion Export Enhancer](https://github.com/SamMed05/Notion-Export-Enhancer): my Python script that improves the appearance and features of HTML documents exported from Notion.
@@ -170,8 +171,8 @@ Just looking at some recent ones I personally encountered:
 - [Cap](https://github.com/CapSoftware/Cap): an open alternative to Loom.
 - [paint.js](https://github.com/LabyStudio/paintdotjs/): an open-source port bringing a Paint.NET-like experience to Linux, macOS, and the [web](https://paintjs.net/). (Incidentally, Paint.NET's original creator, Rick Brewster, is working on a [Wine/Linux](https://x.com/rickbrewPDN/status/2094626538654502939) [port](https://github.com/paintdotnet/Paint.NET-on-Wine) of the 20-year-old codebase and noted it [wouldn't have happened without AI](https://news.ycombinator.com/item?id=49539749): because Wine lacks full Direct2D support, which Paint.NET relies on heavily, he used Claude to generate a ~180,000-line C# clean-room replacement, which drew some [very](https://x.com/LundukeJournal/status/2095129503643091291) [toxic](https://bsky.app/profile/rickbrew.bsky.social/post/3muixecsua22y) [backlash](https://bsky.app/profile/did:plc:tx5mvosoyunwonvwsqs2m2g5/post/3mui2gpjb5c2a) before he deleted his Bluesky announcement.)
 - [headstart](https://github.com/Tech-Dex/headstart): a set of simple interactive visualizations and guides to help practice drawing, very helpful paired with [Drawabox](https://drawabox.com/) lessons.
-- [OpenXplorer](https://github.com/AKolenda/openxplorer): an almost 1-to-1 replica of Windows 11 Explorer for who wants the same experience and UI on Linux ([source](https://www.reddit.com/r/TrueOpenSource/comments/1y82aar/i_ditched_my_pythonwebkitgtk_file_manager_and/)).
 - [Snowhush](https://github.com/mbezruchko/Snowhush): a cross platform open source app that adds on the desktop some nice interactive snow, autumn leaves, rain and more, that is aware of your open windows and your cursor, without excessive overhead on system resources.
+- [Arke](https://github.com/Koimsurai/Arke): a [free-forever](https://github.com/Koimsurai/Arke/discussions/1873#:~:text=It%20stays%20free%20and%20open%20source%2C%20with%20no%20ads%2C%20no%20accounts%2C%20no%20telemetry%20and%20no%20paid%20version%2C%20and%20every%20feature%20is%20for%20everyone), open-source, cross-platform, lightning-fast and nice-looking alternative to Windows File Explorer [developed with Claude](https://github.com/Koimsurai/Arke/discussions/1755#:~:text=Maintainer-,Yes%2C%20Arke%20is%20built%20with%20AI.%20I%20use%20Claude%2C%20on%20the%20Ultra%20plan%2C%20and%20that%20is%20what%20that%20sentence%20refers%20to.,-Marked%20as%20answer). It has great UI, it feels snappy and is already feature rich after just 1 month of development, like macOS-style Column view, inline folder trees expansion, split view, photos view, vertical tabs, a file shelf, a full UI layout editor, built-in filename indexing for instant search, quick look with <kbd>Space</kbd>, native archive & remote browsing, and so much more. I've tested plenty of file managers across Windows (Files, OneCommander) and Linux (Dolphin, Nautilus/GNOME Files, Nemo) and this project developed by 1 person in 1 month already fits my daily workflow much better than mature tools that plateaued just short of what I needed, and because it's cross-platform (unlike the others), I can keep that workflow intact regardless of which OS I'm on.
 
 And I could go on.
 
@@ -190,7 +191,7 @@ And if we were to reject every software that contains AI written code, by now we
 There's always more reflections I want to say on this topic but I'm going to stop here. I finally want to link to a series of new resources and food for thought on this topic that I encountered since the last update of this post, or at least the ones I can remember now and that are the most relevant to me:
 
 - [Other](https://www.youtube.com/watch?v=h7PMmsUb5w0&pp=0gcJCbIIAYcqIYzv) [debates](https://www.youtube.com/watch?v=GDN3mPqJdvo) [by](https://www.youtube.com/watch?v=8Io7MY4SyT4) [Freya](https://www.youtube.com/watch?v=yqU_f7deBwc) [Holmer](https://www.youtube.com/watch?v=ZMfy1LUNCc0) [on](https://www.youtube.com/watch?v=7Apokm_173k) [GenAI](https://www.youtube.com/watch?v=fgGo9YG2Gmg) (very long)
-- Her recent tweet on this:
+- Her recent [tweet](https://x.com/FreyaHolmer/status/2131732083865161870) on this:
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">a peer being inspired by your work is flattering, because it means you helped someone grow in the same craft you're both passionate about
 
 someone copying your work with AI is insulting, because they treat your craft as nothing but a means to an end
@@ -205,27 +206,16 @@ all the different sub-fields in game dev would stop growing, programming, graphi
 
 this is humanity giving up control of our own society and culture. I think that's bad. the end goal is bad</p>&mdash; Freya Holmér (@FreyaHolmer) <a href="https://x.com/FreyaHolmer/status/2131732083865161870">December 12, 2026</a></blockquote>
 <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
-<blockquote><small><p>a peer being inspired by your work is flattering, because it means you helped someone grow in the same craft you're both passionate about
-<br>
-someone copying your work with AI is insulting, because they treat your craft as nothing but a means to an end
-<br>
-the problem with AI is that we are polluting the commons with things humans did not care about, treating so many crafts and the entire concept of understanding and expertise, as a means to an end, while filling public avenues for art with what is effectively creative and epistemological junk food, in favor of some imagined future of &quot;good ideas&quot; and productivity at all cost
-<br>
-to put it more bluntly - the goal of giving every human a big red button that realizes their vision immediately, is bad
-<br>
-if everyone could make a GTA 6 quality game in 5 minutes on a home computer based on a few sentences, it would kill the entire games industry, and it would remove almost all avenues for taking part in culture together, because now everyone has their personal infinite entertainment machine
-<br>
-all the different sub-fields in game dev would stop growing, programming, graphics engineering, 3D modeling, writing, acting, animating, all of this is thrown out in favor of being able to make more entertainment products faster, with less humanity and care, and the only remaining craft we imagine will be left is the high level ideas, at the cost of killing everything else, and then praying that AI won't be doing those higher level ideas either at some point
-<br>
-this is humanity giving up control of our own society and culture. I think that's bad. the end goal is bad — Freya Holmér (@FreyaHolmer) <a href="https://x.com/FreyaHolmer/status/2131732083865161870">December 12, 2026</a></p></small></blockquote>
 - A [hopeful advice from The PrimeTime](https://youtu.be/0F5zG1RQ4Ig?list=PLF318s8J0we4LFHYMx4tABhKN7QDa8RCP&t=671) to devs who feel like they are falling behind (and how what you learn is always valuable)
 - A [software engineering in 2026](https://youtu.be/-AUgb2HLYcU) analysis by NeetCode. By comparison here's his [2024 opinion/commentary](https://www.youtube.com/watch?v=TNq5pf5dLzQ&list=PLF318s8J0we50qBeBnOrDoNK-QnSRfSUe&index=196) on the CS career
 - A crude but real example (and reality check) of what happens when using ChatGPT to replace learning: [ChatGPT ruined a generation of programmers](https://youtu.be/G6GjnVM_3yM?list=PLF318s8J0we4EI2BW8hEzrTgPqoxSL14h) (some comments argue on whose fault is this. I'd say the fault is both from schools if they don't evaluate problem solving correctly and from students if they don't put the effort to actually learn. A system where the latter isn't rewarded and you pass without having to think crititically unfortunately leads to least-effort behavior which in this case is not learning anything)
 - Switching topic, the interesting take from Grant Sanderson on what AI means for math graduates: [There's never been a better time to go into math](https://youtu.be/LKrwhjOI8Nc?list=PLF318s8J0we4LFHYMx4tABhKN7QDa8RCP), and [mathematicians reactions](https://www.youtube.com/watch?v=zqzk43bSdDI) to AI (possibly) solving Riemann Hypothesis. Another interesting [opinion on this Numberphile video](https://youtu.be/FMJrEzK1wz4?t=733) on the future of mathematics after AI
 - The joy of the pain of creation, explained in this [short video by Kurzgesagt](https://youtu.be/_Jm620Z6wyo)
 - [Reasons I am Holding the Line on AI Programming](https://www.boringcactus.com/2026/11/30/not-ai-programming.html) (blog post)
-- [Using AI in security to "build the gym", then lifting the weights yourself](https://0x90.sh/threads/ai-fucked-my-attention-span-so-i-manually-devirtualized-an-anticheat-function.65/)
-- Inigo Quilez response on what to tell 20-year-olds today:
+- [Using AI in security to "build the gym", then lifting the weights yourself](https://0x90.sh/threads/ai-fucked-my-attention-span-so-i-manually-devirtualized-an-anticheat-function.65/) (blog post)
+- [My thoughts on AI coding](https://blog.voxagon.se/2026/12/17/my-thoughts-on-ai-coding.html) by Dennis Gustafsson, the author of Teardown game (blog post)
+  > <small>"That feeling of knowing exactly how everything works is gone as soon as you let the agents in. To be fair, it’s actually pretty similar to the feeling when adding a second programmer to the team. It’s not really a fair game though, since the agents work so incredibly fast you quickly end up in review fatigue.<br>[...]<br>I’m not ready to give up programming altogether, I want to work with the agents, I’m just not sure how. I believe that the amount of pride you feel for a project is deeply related to both the amount of work you put into it and also the satisfaction you got out of it. An AI-coded project is not really yours, it just is. There’s no sunk cost, no blood, sweat and tears. The easier it is to start a new project, the easier it gets to abandon it.<br>[...]<br>My next step will be to investigate ways to use AI while retaining that feeling of control. I’m not sure how important it is from a strict product perspective, but I consider it important for my own personal satisfaction and my attachment to the project (which will both affect the end result). I wish there was some intermediate step between full manual (time consuming, retain all control) and full AI-mode (super fast, give in and lose all control) without having to review every single line, but I haven’t really seen any attempts in that direction or even discussed much."</small>
+- Inigo Quilez [response](https://x.com/iquilezles/status/2130807106131685821) on what to tell 20-year-olds today:
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">Definitely learn to code, and probably get a degree too!
 
 A degree was never about getting a job, it was about learning to learn. Coding was never a bout a job, it was about learning to think in systems.
@@ -234,16 +224,7 @@ Remember we too didn't know what &quot;jobs&quot; would exist when we were 20 to
 
 We made those up as we went along.
 
-Kids will make new ones again. Just make sure they do learn to code (systems thinking) and get a degree (learning to learn) so they are equiped to do it on their own.</p>&mdash; inigo quilez (@iquilezles) <a href="https://x.com/iquilezles/status/2130807106131685821?ref_src=twsrc%5Etfw">December 9, 2026</a></blockquote>
-<blockquote><small><p>Definitely learn to code, and probably get a degree too!
-<br>
-A degree was never about getting a job, it was about learning to learn. Coding was never a bout a job, it was about learning to think in systems.
-<br>
-Remember we too didn't know what &quot;jobs&quot; would exist when we were 20 too. Cloud Architect? UX Designer? AI engineer? Podcast Producer? Product Influence? Sleep Consultant? Personal Trainer? Wind Turbine Technician? Solar panel Installer? Esports event manager?
-<br>
-We made those up as we went along.
-<br>
-Kids will make new ones again. Just make sure they do learn to code (systems thinking) and get a degree (learning to learn) so they are equiped to do it on their own. — inigo quilez (@iquilezles) <a href="https://x.com/iquilezles/status/2130807106131685821">December 9, 2026</a></p></small></blockquote>
+Kids will make new ones again. Just make sure they do learn to code (systems thinking) and get a degree (learning to learn) so they are equiped to do it on their own.</p>&mdash; inigo quilez (@iquilezles) <a href="https://x.com/iquilezles/status/2130807106131685821">December 9, 2026</a></blockquote>
 - [Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973) HackerNews post with great advices on the value of learning. It's a pretty long read, if you prefer listening I'd suggest converting the full thread to plain-text with this [tool](https://tools.simonwillison.net/hacker-news-thread-export) and then read aloud with ElevenReader or similar. Here's a compilation of the best quotes/takeways for archival purposes:<br><br>
   <details>
     <summary>Reveal</summary>
