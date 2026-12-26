@@ -1,0 +1,221 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 740" width="100%" height="100%" style="font-family: -apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif;">
+  <defs>
+    <filter id="cardShadow" x="-2%" y="-2%" width="104%" height="104%">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.06" />
+    </filter>
+    <style>
+      .title { font-size: 28px; font-weight: 800; fill: #0F172A; letter-spacing: -0.5px; }
+      .chart-title { font-size: 19px; font-weight: 700; fill: #1E293B; }
+      .chart-subtitle { font-size: 14px; font-weight: 500; fill: #64748B; }
+      .label { font-size: 14.5px; font-weight: 500; fill: #334155; }
+      .label-italy { font-size: 15px; font-weight: 800; fill: #0F766E; }
+      .value { font-size: 13.5px; font-weight: 700; fill: #FFFFFF; }
+      .value-out-pos { font-size: 13.5px; font-weight: 700; fill: #0F766E; }
+      .value-out-neg { font-size: 13.5px; font-weight: 700; fill: #C2410C; }
+      .source { font-size: 13px; fill: #64748B; }
+      .grid-line { stroke: #E2E8F0; stroke-width: 1; }
+      .zero-line { stroke: #94A3B8; stroke-width: 1.5; }
+    </style>
+  </defs>
+
+  
+  <rect x="24" y="24" width="1192" height="692" rx="12" fill="#FFFFFF" filter="url(#cardShadow)" stroke="#E2E8F0" stroke-width="1" />
+
+  
+  <text x="60" y="76" class="title">English Proficiency in Europe (2026): Italy Ranks Low, Yet Leads Progress</text>
+  <line x1="60" y1="100" x2="1180" y2="100" stroke="#E2E8F0" stroke-width="1" />
+
+  
+  <line x1="620" y1="126" x2="620" y2="646" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 4" />
+
+  
+  <g transform="translate(60, 126)">
+    <text x="0" y="20" class="chart-title">1. Current English Proficiency Score</text>
+    <text x="0" y="42" class="chart-subtitle">Overall score ranking (selected European countries)</text>
+
+    
+    <g transform="translate(0, 62)">
+      
+      <text x="114" y="16" text-anchor="end" class="label">Sweden</text>
+      <rect x="126" y="3" width="370" height="20" rx="3" fill="#CBD5E1" />
+      <text x="489" y="18" text-anchor="end" class="label" fill="#1E293B" font-weight="700">615</text>
+
+      
+      <text x="114" y="44" text-anchor="end" class="label">Austria</text>
+      <rect x="126" y="31" width="368.8" height="20" rx="3" fill="#CBD5E1" />
+      <text x="488" y="46" text-anchor="end" class="label" fill="#1E293B" font-weight="700">613</text>
+
+      
+      <text x="114" y="72" text-anchor="end" class="label">Denmark</text>
+      <rect x="126" y="59" width="368.2" height="20" rx="3" fill="#CBD5E1" />
+      <text x="487" y="74" text-anchor="end" class="label" fill="#1E293B" font-weight="700">612</text>
+
+      
+      <text x="114" y="100" text-anchor="end" class="label">Germany</text>
+      <rect x="126" y="87" width="367.6" height="20" rx="3" fill="#CBD5E1" />
+      <text x="487" y="102" text-anchor="end" class="label" fill="#1E293B" font-weight="700">611</text>
+
+      
+      <text x="114" y="128" text-anchor="end" class="label">Netherlands</text>
+      <rect x="126" y="115" width="366.4" height="20" rx="3" fill="#CBD5E1" />
+      <text x="485" y="130" text-anchor="end" class="label" fill="#1E293B" font-weight="700">609</text>
+
+      
+      <text x="114" y="156" text-anchor="end" class="label">Croatia</text>
+      <rect x="126" y="143" width="365.8" height="20" rx="3" fill="#CBD5E1" />
+      <text x="485" y="158" text-anchor="end" class="label" fill="#1E293B" font-weight="700">608</text>
+
+      
+      <text x="114" y="184" text-anchor="end" class="label">Portugal</text>
+      <rect x="126" y="171" width="364.0" height="20" rx="3" fill="#CBD5E1" />
+      <text x="483" y="186" text-anchor="end" class="label" fill="#1E293B" font-weight="700">605</text>
+
+      
+      <text x="114" y="212" text-anchor="end" class="label">Norway</text>
+      <rect x="126" y="199" width="362.8" height="20" rx="3" fill="#CBD5E1" />
+      <text x="482" y="214" text-anchor="end" class="label" fill="#1E293B" font-weight="700">603</text>
+
+      
+      <text x="114" y="240" text-anchor="end" class="label">Belgium</text>
+      <rect x="126" y="227" width="359.2" height="20" rx="3" fill="#CBD5E1" />
+      <text x="478" y="242" text-anchor="end" class="label" fill="#1E293B" font-weight="700">597</text>
+
+      
+      <text x="114" y="268" text-anchor="end" class="label">Poland</text>
+      <rect x="126" y="255" width="353.2" height="20" rx="3" fill="#CBD5E1" />
+      <text x="472" y="270" text-anchor="end" class="label" fill="#1E293B" font-weight="700">587</text>
+
+      
+      <text x="114" y="296" text-anchor="end" class="label">Finland</text>
+      <rect x="126" y="283" width="352.6" height="20" rx="3" fill="#CBD5E1" />
+      <text x="472" y="298" text-anchor="end" class="label" fill="#1E293B" font-weight="700">586</text>
+
+      
+      <text x="114" y="324" text-anchor="end" class="label">Hungary</text>
+      <rect x="126" y="311" width="352.0" height="20" rx="3" fill="#CBD5E1" />
+      <text x="471" y="326" text-anchor="end" class="label" fill="#1E293B" font-weight="700">585</text>
+
+      
+      <text x="114" y="352" text-anchor="end" class="label">Lithuania</text>
+      <rect x="126" y="339" width="332.1" height="20" rx="3" fill="#CBD5E1" />
+      <text x="451" y="354" text-anchor="end" class="label" fill="#1E293B" font-weight="700">552</text>
+
+      
+      <rect x="-6" y="364" width="524" height="26" rx="4" fill="#CCFBF1" opacity="0.65" />
+      <text x="114" y="382" text-anchor="end" class="label-italy">Italy</text>
+      <rect x="126" y="367" width="325.5" height="20" rx="3" fill="#0F766E" />
+      <text x="444" y="382" text-anchor="end" class="value">541</text>
+
+      
+      <text x="114" y="408" text-anchor="end" class="label">Spain</text>
+      <rect x="126" y="395" width="324.3" height="20" rx="3" fill="#E2E8F0" />
+      <text x="443" y="410" text-anchor="end" class="label" fill="#475569" font-weight="700">539</text>
+
+      
+      <text x="114" y="436" text-anchor="end" class="label">France</text>
+      <rect x="126" y="423" width="318.9" height="20" rx="3" fill="#E2E8F0" />
+      <text x="438" y="438" text-anchor="end" class="label" fill="#475569" font-weight="700">530</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(656, 126)">
+    <text x="0" y="20" class="chart-title">2. Year-over-Year Score Change</text>
+    <text x="0" y="42" class="chart-subtitle">Progress made in the past year (point difference)</text>
+
+    
+    <g transform="translate(0, 62)">
+      <line x1="173" y1="0" x2="173" y2="452" class="grid-line" />
+      <line x1="207" y1="0" x2="207" y2="452" class="grid-line" />
+      <line x1="241" y1="0" x2="241" y2="452" class="grid-line" />
+      <line x1="275" y1="0" x2="275" y2="452" class="zero-line" />
+      <line x1="343" y1="0" x2="343" y2="452" class="grid-line" />
+      <line x1="411" y1="0" x2="411" y2="452" class="grid-line" />
+
+      
+      <rect x="-6" y="0" width="524" height="26" rx="4" fill="#CCFBF1" opacity="0.65" />
+      <text x="112" y="18" text-anchor="end" class="label-italy">Italy</text>
+      <rect x="275" y="3" width="190.4" height="20" rx="3" fill="#0F766E" />
+      <text x="458" y="18" text-anchor="end" class="value">+28</text>
+
+      
+      <text x="112" y="44" text-anchor="end" class="label">Lithuania</text>
+      <rect x="275" y="31" width="61.2" height="20" rx="3" fill="#14B8A6" />
+      <text x="343" y="46" text-anchor="start" class="value-out-pos">+9</text>
+
+      
+      <text x="112" y="72" text-anchor="end" class="label">Sweden</text>
+      <rect x="275" y="59" width="40.8" height="20" rx="3" fill="#14B8A6" />
+      <text x="323" y="74" text-anchor="start" class="value-out-pos">+6</text>
+
+      
+      <text x="112" y="100" text-anchor="end" class="label">Denmark</text>
+      <rect x="275" y="87" width="6.8" height="20" rx="2" fill="#14B8A6" />
+      <text x="289" y="102" text-anchor="start" class="value-out-pos">+1</text>
+
+      
+      <text x="112" y="128" text-anchor="end" class="label">Spain</text>
+      <rect x="268.2" y="115" width="6.8" height="20" rx="2" fill="#EA580C" />
+      <text x="261" y="130" text-anchor="end" class="value-out-neg">-1</text>
+
+      
+      <text x="112" y="156" text-anchor="end" class="label">Austria</text>
+      <rect x="254.6" y="143" width="20.4" height="20" rx="2" fill="#EA580C" />
+      <text x="248" y="158" text-anchor="end" class="value-out-neg">-3</text>
+
+      
+      <text x="112" y="184" text-anchor="end" class="label">Germany</text>
+      <rect x="247.8" y="171" width="27.2" height="20" rx="2" fill="#EA580C" />
+      <text x="241" y="186" text-anchor="end" class="value-out-neg">-4</text>
+
+      
+      <text x="112" y="212" text-anchor="end" class="label">Hungary</text>
+      <rect x="241.0" y="199" width="34.0" height="20" rx="2" fill="#EA580C" />
+      <text x="234" y="214" text-anchor="end" class="value-out-neg">-5</text>
+
+      
+      <text x="112" y="240" text-anchor="end" class="label">Portugal</text>
+      <rect x="227.4" y="227" width="47.6" height="20" rx="3" fill="#EA580C" />
+      <text x="220" y="242" text-anchor="end" class="value-out-neg">-7</text>
+
+      
+      <text x="112" y="268" text-anchor="end" class="label">Croatia</text>
+      <rect x="213.8" y="255" width="61.2" height="20" rx="3" fill="#EA580C" />
+      <text x="207" y="270" text-anchor="end" class="value-out-neg">-9</text>
+
+      
+      <text x="112" y="296" text-anchor="end" class="label">France</text>
+      <rect x="213.8" y="283" width="61.2" height="20" rx="3" fill="#EA580C" />
+      <text x="207" y="298" text-anchor="end" class="value-out-neg">-9</text>
+
+      
+      <text x="112" y="324" text-anchor="end" class="label">Norway</text>
+      <rect x="207.0" y="311" width="68.0" height="20" rx="3" fill="#EA580C" />
+      <text x="200" y="326" text-anchor="end" class="value-out-neg">-10</text>
+
+      
+      <text x="112" y="352" text-anchor="end" class="label">Belgium</text>
+      <rect x="200.2" y="339" width="74.8" height="20" rx="3" fill="#EA580C" />
+      <text x="193" y="354" text-anchor="end" class="value-out-neg">-11</text>
+
+      
+      <text x="112" y="380" text-anchor="end" class="label">Poland</text>
+      <rect x="186.6" y="367" width="88.4" height="20" rx="3" fill="#EA580C" />
+      <text x="180" y="382" text-anchor="end" class="value-out-neg">-13</text>
+
+      
+      <text x="112" y="408" text-anchor="end" class="label">Netherlands</text>
+      <rect x="173.0" y="395" width="102.0" height="20" rx="3" fill="#EA580C" />
+      <text x="166" y="410" text-anchor="end" class="value-out-neg">-15</text>
+
+      
+      <text x="112" y="436" text-anchor="end" class="label">Finland</text>
+      <rect x="159.4" y="423" width="115.6" height="20" rx="3" fill="#EA580C" />
+      <text x="152" y="438" text-anchor="end" class="value-out-neg">-17</text>
+    </g>
+  </g>
+
+  
+  <line x1="60" y1="664" x2="1180" y2="664" stroke="#E2E8F0" stroke-width="1" />
+  <text x="60" y="694" class="source">Source: EF English Proficiency Index (EF EPI).</text>
+</svg>
