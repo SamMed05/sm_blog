@@ -42,9 +42,9 @@ Third-party advertisers and services may also place and read cookies on your bro
 
 If you wish to [disable cookies](https://www.cookiesandyou.com/disable-cookies/windows/chrome/), you may do so through your web browser options. Instructions for doing so can be found on the specific web browsers’ websites.
 
-### Google Analytics
+### Umami Analytics
 
-Google Analytics is a web analytics tool used to help understand how visitors engage with this website. It reports website trends using cookies and web beacons without identifying individual visitors. Read [Google’s Privacy Policy](https://policies.google.com/privacy?hl=en).
+This site uses [Umami](https://umami.is/), a privacy-focused, GDPR-compliant web analytics tool, to understand how visitors engage with the website. Umami does not use cookies or collect personal identifying information, and all data is anonymized. Read [Umami’s Privacy Policy](https://umami.is/privacy).
 
 ### Embedded content from other websites
 
