@@ -41,10 +41,11 @@ Alternatively, you can find the same list on this page (but it might not be in s
 <hr>
 
 #### <span class="material-symbols-outlined">toc</span> Table of contents
+
 {% unless page.notoc %}
 <div id="inline_toc" markdown="1">
 
-* TOC
+- TOC
 {:toc}
 
 </div>
