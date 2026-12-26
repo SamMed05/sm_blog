@@ -3,6 +3,7 @@ title: "How I make my Anki decks"
 date: 2025-12-10
 feature_image: "/sm_blog/assets/anki/anki-banner.png"
 categories: Projects University
+allow_ai: true
 ---
 
 A set of tips & tricks and other useful info I learned while creating my [Anki decks]({{ "/anki/" | relative_url }}) (and my university workflow).

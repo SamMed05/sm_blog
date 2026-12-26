@@ -3,6 +3,7 @@ title: "How school works in Italy"
 date: 2022-09-08
 feature_image: "/sm_blog/assets/images/how-school-works-in-italy-images/feature-image.png"
 categories: School
+allow_ai: true
 ---
 
 The Italian school system and how school works in Italy in general as of 2022, also from a student perspective.

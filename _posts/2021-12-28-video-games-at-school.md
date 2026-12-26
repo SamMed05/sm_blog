@@ -3,6 +3,7 @@ title:  "Video games at school"
 date:  2021-12-28
 feature_image: "/sm_blog/assets/images/video-games-at-school-images/feature-image.png"
 categories: School Gaming
+allow_ai: true
 ---
 
 This special post contains a list of video games useful for education, a guide for their implementation in class, tons of resources about this topic and my reflections on the benefits of gaming in school.

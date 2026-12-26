@@ -81,8 +81,7 @@ plugins:
 #  url: https://github.com/daviddarnes/alembic
 
 defaults:
-  -
-    scope:
+  - scope:
       path: ""
       type: "posts"
     values:
@@ -92,6 +91,7 @@ defaults:
       # permalink: "/:categories/:year/:month/:day/:title"
       permalink: "/:year/:month/:day/:title"
       is_post: true
+      allow_ai: false # AI bots blocked by default; set to true to allow by default
 
 # Google Analytics
 google_analytics: G-26MQZ1PWBZ

@@ -3,6 +3,7 @@ title: "My problem with GenAI (updated)"
 date: 2025-12-11
 feature_image: "/sm_blog/assets/images/my-problem-with-genai-images/feature-image.jpg"
 categories: AI Life-lessons Motivation
+allow_ai: true
 ---
 
 My principles and concerns regarding generative AI.

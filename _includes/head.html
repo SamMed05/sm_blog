@@ -6,6 +6,12 @@
   {% if page.indexing == false %}
     <meta name="robots" content="noindex">
   {% endif %}
+
+  <!-- allow AI crawlers per-page -->
+  <!-- note: many AI bots (like GPTBot and ClaudeBot) primarily check robots.txt rather than noai tag, so this is not enough -->
+  {% unless page.allow_ai %}
+    <meta name="robots" content="noai, noimageai">
+  {% endunless %}
   
   <meta name="theme-color" content="{{ site.manifest.theme_color | default: '#032040' }}"/>
 

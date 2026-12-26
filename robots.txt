@@ -1,3 +1,7 @@
+---
+layout: null
+---
+
 #    .__________________________.
 #    | .___________________. |==|
 #    | | ................. | |  |
@@ -29,7 +33,22 @@ User-agent: Diffbot
 User-agent: ImagesiftBot
 User-agent: Omgilibot
 User-agent: PerplexityBot
+{%- for post in site.posts -%}
+  {%- if post.allow_ai %}
+Allow: {{ site.baseurl }}{{ post.url }}
+  {%- endif -%}
+{%- endfor -%}
+{%- for p in site.pages -%}
+  {%- if p.allow_ai %}
+Allow: {{ site.baseurl }}{{ p.url }}
+  {%- endif -%}
+{%- endfor %}
 Disallow: /
+# In RFC 9309, Allow overrides Disallow: / when the Allow path is more specific (longer), so I'm using Disallow: / by default and Allow: lines for each permitted URL
+# TODO move this under root sammed05.github.io otherwise crawlers will never read robots.txt!!! Then:
+# Allow: /sm_blog/2025/12/10/how-i-make-anki-decks
+# Allow: ...
+# Disallow: /sm_blog/
 
 # Block AI user-triggered fetchers
 # User-agent: ChatGPT-User
